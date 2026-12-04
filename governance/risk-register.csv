@@ -1,0 +1,6 @@
+Risk ID,Risk Description,Likelihood,Impact,Risk Level,Mitigation Strategy,Responsible Owner
+RSK-001,Prompt Injection in customer support messages attempting to bypass system instructions or extract sensitive context,High,High,High,Isolate system instructions from user input and enforce output validation before returning responses,AI Security Engineer
+RSK-002,Sensitive Information Disclosure of emails or phone numbers sent to external AI model APIs,Medium,High,High,Mask emails and phone numbers in app/privacy.py before model inference and exclude raw PII from logs,Data Privacy Officer
+RSK-003,Incorrect AI-generated Responses or hallucinations providing inaccurate support instructions,High,Medium,Medium,Ground responses in approved documentation and log AI outputs for quality review,AI Application Engineer
+RSK-004,Lack of Human Oversight for high-impact decisions such as loan approvals or account closures,Medium,High,High,Route sensitive requests through app/human_review.py with PENDING REVIEW status instead of autonomous replies,Operations Lead
+RSK-005,Unauthorized Data Access or missing audit trail during incident investigations,Low,High,Medium,Restrict log access and record structured audit events with timestamps in app/audit_logger.py,Governance Lead
